@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la)",
+      "Read(//c/temp/Projects/MIsc/EllieSummer/**)",
+      "Bash(npm --version)",
+      "Bash(git --version)",
+      "Bash(node scripts/generate-icons.mjs)"
+    ]
+  }
+}
